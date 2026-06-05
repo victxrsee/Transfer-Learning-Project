@@ -1,20 +1,6 @@
-# Environments
-.venv/
-venv/
-__pycache__/
-*.pyc
-
-# Data & model artifacts (delivered separately per assignment)
-data/
-checkpoints/
-*.pt
-submission.csv
-
-# OS / editor
-.DS_Store
-.ipynb_checkpoints/
-
-# Other coursework not part of this project
-*.ipynb
-winequality-*.csv
-CLAUDE_CODE_CONTEXT.md
+# Ignore everything by default, then allow only the project files
+/*
+!.gitignore
+!README.md
+!CSE144_Final_Project.py
+!CSE144_Transfer_Learning_Project_Report_Victor_Chen.pdf
