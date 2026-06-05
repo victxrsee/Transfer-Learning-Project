@@ -1,0 +1,20 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data & model artifacts (delivered separately per assignment)
+data/
+checkpoints/
+*.pt
+submission.csv
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+
+# Other coursework not part of this project
+*.ipynb
+winequality-*.csv
+CLAUDE_CODE_CONTEXT.md
